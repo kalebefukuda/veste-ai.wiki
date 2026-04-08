@@ -306,3 +306,28 @@ pessoas que já utilizam programas de afiliados em plataformas como Shopee.
 
 **Nível técnico esperado:** Básico a intermediário. Familiarizados com
 redes sociais e com o conceito de links de afiliado.
+
+## 1.5 Objetivos do Projeto
+
+### Objetivo Geral
+
+Centralizar em uma única plataforma a descoberta e a compra de looks de
+moda para o mercado brasileiro, eliminando a fricção entre inspiração e
+compra para o consumidor e criando uma oportunidade de renda para pessoas
+que têm gosto por moda mas não têm onde monetizar essa curadoria.
+
+---
+
+### Objetivos Específicos
+
+1. Desenvolver um feed navegável de looks completos com links de compra
+   centralizados, permitindo que o consumidor acesse todas as peças de
+   um look em um único lugar
+2. Construir um editor de looks que permita ao criador montar composições
+   com peças de múltiplas lojas e associar links de afiliado a cada peça
+3. Integrar o Google Gemini como ferramenta de apoio ao criador na
+   composição visual dos looks
+4. Registrar e exibir métricas de cliques por look, dando ao criador
+   visibilidade sobre o desempenho do seu conteúdo
+5. Disponibilizar a plataforma em produção como um produto funcional,
+   acessível publicamente e validado com usuários reais
