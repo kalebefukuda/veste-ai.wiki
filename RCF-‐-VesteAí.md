@@ -272,3 +272,37 @@ O VesteAí preenche essa lacuna com dois diferenciais centrais:
 2. **Acesso aberto para criadores:** qualquer pessoa com gosto por moda
    pode criar um perfil e começar a monetizar, sem necessidade de
    audiência prévia ou aprovação editorial
+
+## 1.4 Público-Alvo
+
+O VesteAí atende dois perfis de usuário distintos:
+
+### Consumidores
+
+**Perfil:** Pessoas entre 18 e 35 anos com interesse em moda, que utilizam
+redes sociais como Instagram, Pinterest e TikTok para buscar inspiração de
+looks no dia a dia.
+
+**Contexto de uso:** Navegam pelo feed em busca de looks completos para
+ocasiões específicas — trabalho, lazer, eventos — e querem poder comprar
+as peças sem precisar pesquisar em múltiplos sites.
+
+**Nível técnico esperado:** Básico. Familiarizados com redes sociais e
+compras online em marketplaces como Shopee e Mercado Livre.
+
+---
+
+### Criadores
+
+**Perfil:** Pessoas com interesse em moda e senso estético desenvolvido,
+que já montariam looks por prazer mas não têm uma plataforma dedicada para
+publicar e monetizar essa curadoria. Não necessariamente possuem audiência
+prévia em outras redes sociais.
+
+**Contexto de uso:** Montam looks combinando peças de diferentes lojas,
+associam links de afiliado a cada peça e publicam no feed da plataforma
+para gerar renda extra com as compras que seus looks influenciam. Incluem
+pessoas que já utilizam programas de afiliados em plataformas como Shopee.
+
+**Nível técnico esperado:** Básico a intermediário. Familiarizados com
+redes sociais e com o conceito de links de afiliado.
