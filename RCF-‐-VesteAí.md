@@ -336,7 +336,7 @@ que têm gosto por moda mas não têm onde monetizar essa curadoria.
 
 - Pelo menos 5 looks publicados no feed por criadores reais até o Demo Day
 - Pelo menos 1 clique em link de compra registrado por look publicado
-- Tempo de carregamento do feed inferior a 2 segundos em conexão 4G
+- Suporte a 200 usuários simultâneos sem degradação de performance
 - Cobertura mínima de 70% de testes unitários no back-end
 - Integração com Google Gemini funcional com geração de imagem em menos
   de 30 segundos
