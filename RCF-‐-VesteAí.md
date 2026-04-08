@@ -91,3 +91,59 @@ Ferramentas de link em bio são genéricas e não foram feitas para composição
 de looks com múltiplas peças. O resultado é uma fricção alta na jornada
 do consumidor e uma oportunidade de renda desperdiçada para quem tem
 gosto por moda mas não tem onde canalizar isso.
+
+## 1.2 Origem da Demanda e Evidências
+
+### Pesquisa com Usuários
+
+Foram realizadas conversas informais com 5 pessoas dos dois perfis de
+usuário da plataforma. Não houve formulário estruturado — as conversas
+seguiram um roteiro livre com foco em identificar dores no processo de
+compra de moda online e no uso de links de afiliado.
+
+**Perfis entrevistados:** consumidores de moda online e pessoas que já
+utilizam links de afiliado em plataformas como Shopee.
+
+**Principais dores identificadas:**
+
+| Perfil | Dor relatada |
+|---|---|
+| Consumidor | Dificuldade em encontrar onde comprar peças de looks vistos nas redes sociais |
+| Consumidor | Necessidade de pesquisar em vários sites para montar um look completo |
+| Criador | Falta de uma plataforma dedicada para montar e publicar looks com links de afiliado |
+| Criador | Dificuldade em organizar links de produtos de lojas diferentes em um só lugar |
+
+**Padrão observado:** todos os entrevistados demonstraram interesse em uma
+plataforma unificada para descoberta e compra de looks.
+
+### Evidência de Interesse
+
+O comportamento de busca por links nos comentários de posts de moda é um
+padrão recorrente e documentado nas redes sociais. A imagem abaixo ilustra
+um post no Instagram onde seguidores pedem o preço e o link das peças
+diretamente nos comentários, sem receber nenhuma resposta centralizada —
+evidência direta da dor que o VesteAí se propõe a resolver:
+
+![Instagram sem link](https://raw.githubusercontent.com/kalebefukuda/veste-ai/docs/rfc/docs/assets/instagram-no-link.png)
+
+### Contexto de Mercado
+
+Os dados do mercado brasileiro reforçam que o problema ocorre em um
+segmento de alto volume e crescimento acelerado:
+
+- A moda é o **segmento líder do e-commerce nacional em volume**, com
+  crescimento de 35% nas vendas em 2025, faturando R$ 2,9 bilhões segundo
+  a pesquisa NuvemCommerce (2026).
+- **66% dos brasileiros preferem comprar roupas, calçados e acessórios
+  online**, segundo pesquisa "Consumo de moda no Brasil" do Opinion Box.
+- O mercado brasileiro de **social commerce** — compras originadas
+  diretamente das redes sociais — projeta crescimento de 16,1% ao ano,
+  atingindo US$ 4,16 bilhões em 2025, segundo dados da Wake.
+- O **Instagram é utilizado organicamente por 97% das lojas de moda**,
+  o maior índice entre todos os setores do e-commerce nacional
+  (NuvemCommerce, 2026).
+
+Esses dados indicam que o comportamento de descoberta de moda pelas redes
+sociais já é consolidado no Brasil — e que a lacuna entre inspiração e
+compra ocorre justamente no segmento de maior crescimento do e-commerce
+nacional.
