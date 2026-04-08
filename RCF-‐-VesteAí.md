@@ -147,3 +147,128 @@ Esses dados indicam que o comportamento de descoberta de moda pelas redes
 sociais já é consolidado no Brasil — e que a lacuna entre inspiração e
 compra ocorre justamente no segmento de maior crescimento do e-commerce
 nacional.
+
+## 1.3 Análise de Soluções Existentes (Benchmark)
+
+### Pinterest
+**Link:** https://pinterest.com  
+**Público-alvo:** Usuários em busca de inspiração visual em geral  
+**Funcionalidades principais:**
+- Feed de imagens organizadas por interesse
+- Redirecionamento automático para produtos similares via Amazon
+- Salvar pins em coleções pessoais
+
+**Limitações:**
+- Redirecionamento funciona apenas com catálogo da Amazon (EUA)
+- Não suporta lojas brasileiras como Shopee, Shein, Renner ou C&A
+- O link de produto é gerado automaticamente por reconhecimento de imagem,
+  não por curadoria intencional de um criador
+- Não existe monetização para quem publicou o conteúdo original
+- Não há conceito de "look completo" — cada peça é tratada isoladamente
+
+---
+
+### LTK (LikeToKnowIt)
+**Link:** https://shopltk.com  
+**Público-alvo:** Influenciadores de moda e consumidores globais  
+**Funcionalidades principais:**
+- Criadores publicam looks com links de afiliado de múltiplas lojas
+- Feed navegável com looks completos e shoppable
+- App dedicado com mais de 8 milhões de usuários mensais
+- Parceria com mais de 7.000 varejistas globais
+
+**Limitações:**
+- Plataforma americana com foco no mercado norte-americano e europeu
+- Não tem integração nativa com as principais lojas brasileiras
+  (Shopee, Mercado Livre, Shein BR, Renner, C&A)
+- Exige aprovação para criadores — não é aberto para qualquer pessoa
+- Requer audiência prévia nas redes sociais para ser aceito como criador
+- Interface e suporte em inglês, sem localização para o Brasil
+
+---
+
+### OQVestir
+**Link:** https://oqvestir.com.br  
+**Público-alvo:** Consumidores brasileiros de moda premium  
+**Funcionalidades principais:**
+- E-commerce multimarcas com mais de 300 marcas nacionais e internacionais
+- Curadoria editorial com sugestões de looks prontos
+- Seções "Looks da Semana" e "Novidades"
+
+**Limitações:**
+- É um e-commerce: só vende peças do próprio catálogo
+- Não permite links de lojas externas (Shopee, Shein, etc.)
+- Não existe figura de criador — a curadoria é feita internamente
+  pela equipe editorial
+- Não há monetização para usuários externos
+- Foco em moda premium, excluindo o público que compra em marketplaces
+
+---
+
+### Instagram e TikTok
+**Links:** https://instagram.com / https://tiktok.com  
+**Público-alvo:** Criadores de conteúdo e consumidores em geral  
+**Funcionalidades principais:**
+- Publicação de fotos e vídeos de looks com grande alcance orgânico
+- Link na bio para redirecionar seguidores
+- Instagram Shopping para marcas parceiras
+
+**Limitações:**
+- Não existe uma forma nativa de organizar múltiplos links de afiliado
+  por look — criadores dependem de ferramentas externas como Linktree
+- O consumidor precisa sair da plataforma e buscar cada peça manualmente
+- Não há rastreamento de cliques por peça ou por look
+- Instagram Shopping só está disponível para marcas, não para criadores
+  independentes com links de afiliado de múltiplas lojas
+- O conteúdo se perde no feed com o tempo — não há organização por look
+
+---
+
+### Comparação
+
+| Solução | Pontos Fortes | Limitações |
+|---|---|---|
+| Pinterest | Inspiração visual consolidada, grande base de usuários | Só integra Amazon (EUA), sem monetização para criadores, sem suporte a lojas BR |
+| LTK | Modelo mais próximo do VesteAí, links de afiliado por look, app dedicado | Foco no mercado americano, sem lojas BR, exige aprovação e audiência prévia |
+| OQVestir | Curadoria editorial brasileira, e-commerce consolidado | Catálogo fechado, sem criadores externos, sem links de lojas parceiras |
+| Instagram/TikTok | Alcance massivo, criadores ativos em moda | Sem links organizados por look, sem rastreamento por peça, sem monetização direta |
+
+---
+
+### Diferencial do Projeto
+
+**Por que criar algo novo?**
+
+Nenhuma das soluções existentes resolve os dois lados do problema
+simultaneamente para o mercado brasileiro:
+
+- O **LTK** é a referência global mais próxima do VesteAí, mas é
+  construído para o mercado americano e europeu. Não tem integração
+  com as lojas onde o brasileiro de fato compra — Shopee, Mercado Livre,
+  Shein, Renner e C&A — e exige que o criador já tenha uma audiência
+  consolidada para ser aceito na plataforma.
+
+- O **Pinterest** entrega inspiração mas não resolve a compra, e o
+  **Instagram/TikTok** entregam alcance mas não entregam organização
+  nem monetização estruturada.
+
+- O **OQVestir** é brasileiro mas é um e-commerce fechado — a curadoria
+  é editorial, não existe criador independente, e o consumidor só pode
+  comprar peças do catálogo da própria plataforma.
+
+**Qual lacuna o VesteAí preenche?**
+
+O modelo do VesteAí é inspirado no LTK, plataforma americana que valida
+globalmente que esse modelo funciona. O Brasil é o nono maior mercado de
+e-commerce do mundo, com moda como categoria líder em volume — e não existe
+nenhuma plataforma equivalente ao LTK construída para esse mercado.
+
+O VesteAí preenche essa lacuna com dois diferenciais centrais:
+
+1. **Focado no mercado brasileiro:** construído para o consumidor e o
+   criador brasileiro, com compatibilidade com Shopee, Mercado Livre,
+   Shein, Renner e C&A — as plataformas de e-commerce mais consumidas
+   pelo público brasileiro
+2. **Acesso aberto para criadores:** qualquer pessoa com gosto por moda
+   pode criar um perfil e começar a monetizar, sem necessidade de
+   audiência prévia ou aprovação editorial
