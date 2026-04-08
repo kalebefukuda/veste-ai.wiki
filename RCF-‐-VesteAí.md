@@ -331,3 +331,13 @@ que têm gosto por moda mas não têm onde monetizar essa curadoria.
    visibilidade sobre o desempenho do seu conteúdo
 5. Disponibilizar a plataforma em produção como um produto funcional,
    acessível publicamente e validado com usuários reais
+
+## 1.6 Métricas de Sucesso (KPIs)
+
+- Pelo menos 5 looks publicados no feed por criadores reais até o Demo Day
+- Pelo menos 1 clique em link de compra registrado por look publicado
+- Tempo de carregamento do feed inferior a 2 segundos em conexão 4G
+- Cobertura mínima de 70% de testes unitários no back-end
+- Integração com Google Gemini funcional com geração de imagem em menos
+  de 30 segundos
+- Aplicação acessível publicamente via URL estável em ambiente de produção
