@@ -1672,7 +1672,7 @@ interface final.
 **Stack:** Next.js + Tailwind CSS
 **Paleta:** `#8B5CF6` (purple), `#C4A8FF` (purple-light), `#F472B6` (rose), `#1E1B4B` (navy)
 
-![Landing Page VesteAí](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/lp-veste-ai.png)
+![Landing Page VesteAí](https://raw.githubusercontent.com/kalebefukuda/veste-ai/docs/rfc/docs/assets/lp-veste-ai.png)
 
 > A landing page não representa o design final da aplicação — é uma
 > referência de identidade visual e proposta de valor do produto.
