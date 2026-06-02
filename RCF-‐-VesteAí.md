@@ -1284,26 +1284,15 @@ e por período, atendendo ao RF16 com menos código de infraestrutura.
 
 ---
 
-### Google Cloud Monitoring (Observabilidade)
+### Prometheus + Grafana (Observabilidade)
 
-O monitoramento de infraestrutura é realizado pelo Google Cloud
-Monitoring, já incluso no GCP sem configuração adicional. São
-monitorados: latência das rotas da API, taxa de erros HTTP, uso de
-CPU e memória dos serviços e disponibilidade da aplicação. Alertas
-são configurados para disponibilidade abaixo de 99% (RNF08) e
-latência acima dos limites definidos em RNF01–RNF03.
+O monitoramento de infraestrutura é realizado com Prometheus para coleta de métricas e Grafana para visualização, ambos executados como containers Docker na própria instância EC2. São monitorados: latência das rotas da API, taxa de erros HTTP, uso de CPU e memória dos serviços e disponibilidade da aplicação. Alertas são configurados para disponibilidade abaixo de 99% (RNF08) e latência acima dos limites definidos em RNF01–RNF03.
 
 ---
 
-### Google Cloud Platform (Infraestrutura e Deploy)
+### Amazon Web Services (Infraestrutura e Deploy)
 
-A aplicação é hospedada no Google Cloud Platform. O backend FastAPI é
-implantado no App Engine (Python runtime nativo, sem necessidade de
-containerização) e o frontend Next.js no Cloud Run ou via build estático.
-O banco de dados PostgreSQL é provisionado no Cloud SQL. A escolha pelo
-GCP é motivada pela integração direta com a Google Gemini API — ambos
-no mesmo ecossistema — e pelo modelo de cobrança por uso, adequado ao
-volume esperado de um MVP.
+A aplicação é hospedada na Amazon Web Services. O backend FastAPI e o frontend Next.js são implantados em uma instância EC2 (t2.micro) via containers Docker, e o banco de dados PostgreSQL é provisionado no Amazon RDS (db.t3.micro). A escolha pela AWS é motivada pelo free tier de 12 meses — que cobre EC2 e RDS dentro do volume esperado de um MVP — e pelo controle total sobre a infraestrutura que a combinação EC2 + Docker proporciona, demonstrando domínio técnico sobre o ambiente de execução.
 
 ---
 
@@ -1321,8 +1310,8 @@ volume esperado de um MVP.
 | CI/CD | GitHub Actions | Jenkins | Integrado ao repositório, sem infraestrutura adicional |
 | Qualidade | SonarCloud | SonarQube (self-hosted) | Análise automática integrada ao PR sem setup de servidor |
 | Product Analytics | PostHog | ClickTracker customizado | Rastreamento de eventos sem construir infraestrutura própria |
-| Monitoramento | Google Cloud Monitoring | Prometheus + Grafana | Já incluso no GCP, sem setup adicional |
-| Infraestrutura | GCP App Engine + Cloud SQL | AWS EC2 | Mesmo ecossistema da Gemini API, cobrança por uso |
+| Monitoramento | Prometheus + Grafana | Google Cloud Monitoring | Open-source, sem custo adicional, demonstra domínio técnico |
+| Infraestrutura | AWS EC2 + RDS | GCP App Engine + Cloud SQL | Free tier de 12 meses, controle total sobre infraestrutura |
 
 ---
 
@@ -1458,14 +1447,14 @@ segundo semestre de 2026, com entrega e apresentação no Demo Day.
 
 | Marco | Descrição | Período |
 |-------|-----------|---------|
-| M7 | Setup do monorepo, pipeline CI/CD (GitHub Actions), SonarCloud e ambientes GCP | Agosto 2026 |
+| M7 | Setup do monorepo, pipeline CI/CD (GitHub Actions), SonarCloud e ambientes AWS | Agosto 2026 |
 | M8 | Backend: autenticação, modelo de dados e CRUD de looks (TDD) | Agosto 2026 |
 | M9 | Backend: rastreamento de cliques, validação de links e integração Gemini (TDD) | Setembro 2026 |
 | M10 | Frontend: feed de looks, tela de detalhes e carrinho | Setembro 2026 |
 | M11 | Frontend: editor de looks, painel do creator e autenticação | Outubro 2026 |
 | M12 | Integração Stripe (assinatura Pro) e testes de integração | Outubro 2026 |
-| M13 | Testes unitários (75% backend, 25% frontend), PostHog e Google Cloud Monitoring | Novembro 2026 |
-| M14 | Deploy no Google Cloud Run, validação com usuários reais e ajustes finais | Novembro 2026 |
+| M13 | Testes unitários (75% backend, 25% frontend), PostHog e Prometheus + Grafana | Novembro 2026 |
+| M14 | Deploy na AWS EC2, validação com usuários reais e ajustes finais | Novembro 2026 |
 | M15 | Demo Day — apresentação do produto funcional | Dezembro 2026 |
 
 ---
@@ -1482,7 +1471,7 @@ forem atendidos simultaneamente:
 - Pipeline CI/CD ativo com execução automática de testes a cada push
 - SonarCloud sem issues críticos de segurança ou qualidade
 - Monitoramento configurado (Prometheus + Grafana) em produção
-- Aplicação acessível publicamente no Google Cloud Run via URL estável
+- Aplicação acessível publicamente na AWS EC2 via URL estável
 - Pelo menos 5 looks publicados por criadores reais antes do Demo Day
 - Pelo menos 1 clique em link de compra registrado por look publicado
 
@@ -1492,28 +1481,25 @@ O deploy do VesteAí é realizado automaticamente pelo pipeline CI/CD a
 cada merge na branch `main`. O processo segue os passos abaixo:
 
 **Pré-requisitos:**
-- Conta no Google Cloud Platform com projeto configurado
-- Cloud SQL (PostgreSQL) provisionado
-- Variáveis de ambiente configuradas no Secret Manager do GCP:
+- Conta na AWS com instância EC2 (t2.micro) e RDS PostgreSQL (db.t3.micro) configurados
+- Docker e Docker Compose instalados na instância EC2
+- Variáveis de ambiente configuradas via AWS Secrets Manager ou `.env` na instância:
   `DATABASE_URL`, `JWT_SECRET`, `GEMINI_API_KEY`, `STRIPE_SECRET_KEY`,
   `STRIPE_WEBHOOK_SECRET`
 
 **Pipeline automatizado (GitHub Actions):**
 1. Executa testes unitários (backend e frontend)
 2. Executa análise estática via SonarCloud
-3. Realiza deploy do backend no GCP App Engine (`gcloud app deploy`)
-4. Realiza deploy do frontend no GCP Cloud Run
-5. Executa smoke test na URL pública
+3. Realiza build das imagens Docker
+4. Envia as imagens para o Amazon ECR
+5. Conecta via SSH na instância EC2 e executa `docker compose up -d`
+6. Executa smoke test na URL pública
 
 **Deploy manual (emergencial):**
 ```bash
-# Backend (App Engine)
-cd backend
-gcloud app deploy
-
-# Frontend (Cloud Run)
-cd frontend
-gcloud run deploy vesteai-frontend --source . --region us-central1
+# Na instância EC2
+docker compose pull
+docker compose up -d
 ```
 
 > O deploy manual via SSH ou FTP não é utilizado em nenhuma circunstância.
