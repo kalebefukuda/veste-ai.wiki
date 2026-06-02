@@ -866,8 +866,7 @@ contexto geral do sistema até os componentes internos de cada serviço.
 
 ### Nível 1 — Contexto do Sistema
 
-No nível de contexto, o VesteAí é tratado como uma caixa preta. O objetivo
-é identificar quem interage com o sistema e quais sistemas externos ele depende,
+No nível de contexto, o objetivo é identificar quem interage com o sistema e quais sistemas externos ele depende,
 sem detalhar como o sistema funciona internamente.
 
 Dois atores humanos interagem diretamente com a plataforma. O **Visitante** é
@@ -880,8 +879,7 @@ separação de contas entre os dois comportamentos.
 O VesteAí depende de três sistemas externos. A **Google Gemini API** é utilizada
 pelo módulo de geração de imagem — quando o creator opta por não fazer upload
 de uma foto e aciona o assistente de IA para gerar uma imagem de referência do
-look. O **Stripe** processa exclusivamente a assinatura Pro do creator
-(R$29/mês), que libera publicações ilimitadas de looks; a plataforma não
+look. O **Stripe** processa exclusivamente a assinatura Pro do creator, que libera publicações ilimitadas de looks; a plataforma não
 processa pagamentos de produtos nem armazena dados financeiros dos consumidores.
 As **Lojas Externas de E-commerce** (Shopee, Mercado Livre, Shein, Renner, C&A
 e demais) não integram com o VesteAí via API — o sistema apenas redireciona o
@@ -989,8 +987,7 @@ relacional com os tipos de dados adotados no PostgreSQL.
   e ao look ao qual essa peça pertence; cada registro de clique pertence a
   exatamente uma peça.
 - `User` **N:M** `Look` via `SavedLook` — um usuário pode salvar múltiplos
-  looks e um mesmo look pode ser salvo por múltiplos usuários; a entidade
-  `SavedLook` representa essa associação com o registro da data de salvamento.
+  looks e um mesmo look pode ser salvo por múltiplos usuários.
 
 ---
 
@@ -1174,13 +1171,6 @@ beneficiam do SSR para indexação por mecanismos de busca e carregamento rápid
 sem autenticação, enquanto o editor de looks e o painel do creator operam
 com estado dinâmico no cliente.
 
-A alternativa direta seria um SPA puro com React e Vite, que entrega
-interatividade equivalente mas sem renderização no servidor — o que
-prejudicaria a indexabilidade do feed de looks e o tempo de carregamento
-percebido pelo visitante não autenticado. O Next.js elimina essa troca ao
-permitir que cada rota adote a estratégia de renderização mais adequada ao
-seu perfil de acesso.
-
 ---
 
 ### FastAPI com Python (Backend)
@@ -1190,13 +1180,6 @@ performance, tipagem estática nativa via Pydantic e geração automática de
 documentação OpenAPI. A tipagem forte no contrato da API reduz erros de
 integração com o frontend e facilita a validação dos dados de entrada sem
 código boilerplate adicional.
-
-Em relação ao Flask — a alternativa Python mais comum — o FastAPI oferece
-suporte nativo a operações assíncronas e validação de dados integrada ao
-framework, o que é relevante para operações de I/O como chamadas à Gemini API
-e ao Stripe. A escolha por Python como linguagem do backend também é motivada
-pela facilidade de integração com SDKs de IA, considerando que a Google AI SDK
-para Python é a mais madura e documentada entre as disponíveis.
 
 ---
 
@@ -1210,12 +1193,6 @@ relacionamentos bem definidos (Look → Piece → Click) e as consultas de
 métricas do painel do creator se beneficiam da expressividade do SQL
 para agregações.
 
-A alternativa de um banco NoSQL como MongoDB não foi adotada porque o
-esquema de dados do VesteAí é estável e fortemente relacional. A
-flexibilidade de esquema do MongoDB não apresenta vantagem nesse contexto
-e introduz complexidade adicional na manutenção da integridade referencial
-entre as entidades.
-
 ---
 
 ### Google Gemini API (Geração de Imagem)
@@ -1227,21 +1204,13 @@ ampla. A integração se encaixa no fluxo do creator como uma funcionalidade
 auxiliar: o creator que não tem uma foto do look pode gerar uma imagem de
 referência sem precisar sair da plataforma.
 
-Em relação à alternativa DALL-E da OpenAI, a Gemini API foi preferida pela
-integração mais direta com o ecossistema Google e pela disponibilidade de
-modelos de geração de imagem com custo por chamada adequado ao volume
-esperado em um MVP. A funcionalidade é apresentada ao usuário como um
-auxílio à criação, não como diferencial central — o que justifica uma
-escolha pragmática baseada em disponibilidade e custo operacional.
-
 ---
 
 ### Stripe (Processamento de Assinatura)
 
 O Stripe foi escolhido para processar a assinatura Pro do creator por ser a
 plataforma de pagamentos recorrentes com melhor suporte a webhooks, documentação
-mais completa e SDK oficial para Python. O modelo de assinatura recorrente
-(R$29/mês) é exatamente o caso de uso central do Stripe — o que simplifica
+mais completa e SDK oficial para Python. O modelo de assinatura recorrente é exatamente o caso de uso central do Stripe — o que simplifica
 a implementação em comparação com soluções alternativas como PagSeguro ou
 Mercado Pago, que têm suporte menos maduro a cobranças recorrentes
 programáticas.
@@ -1278,10 +1247,6 @@ a consistência entre as versões dos dois serviços, simplifica o gerenciamento
 de dependências compartilhadas e permite que um único pull request abranja
 alterações que afetam tanto o frontend quanto o backend — o que é especialmente
 relevante em um projeto desenvolvido por um único desenvolvedor.
-
-A alternativa de repositórios separados (polyrepo) introduziria overhead de
-sincronização sem benefício real no contexto do MVP — os times independentes
-que justificariam repositórios separados não existem nesse projeto.
 
 ---
 
