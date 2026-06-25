@@ -1641,20 +1641,19 @@ imediato na proposta e perguntaram quando a plataforma estaria disponível.
 # 10. Parecer do Comitê de Avaliação
 
 
-**Avaliador 1:** __________________________
+**Avaliador 1:** 
+Nome: JANAINA FONTANA BIFFI DUARTE
 
+Assinatura: _____________________
 
-
-
-Observações:
 
 ---
 
-**Avaliador 2:** __________________________
+**Avaliador 2:**
+Nome: LUIZ CARLOS CAMARGO
+
+Assinatura: _____________________
 
 
-
-
-Observações:
 
 ---
