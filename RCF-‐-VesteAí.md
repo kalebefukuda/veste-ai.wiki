@@ -525,7 +525,7 @@ de concluir a ação. Se já estiver autenticado, o look é salvo imediatamente.
 Essa é a única ação do consumer que exige autenticação — explorar o feed e
 clicar em links de compra são acessíveis a qualquer visitante.
 
-![Fluxo do Consumer](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-consumer.png)
+![Fluxo do Consumer](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-consumer.png)
 
 ---
 
@@ -551,7 +551,7 @@ o look é revisado e publicado, tornando-se visível no feed da plataforma.
 Após a publicação, o creator pode acompanhar as métricas de cliques no seu
 painel.
 
-![Fluxo do Creator](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-creator.png)
+![Fluxo do Creator](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-creator.png)
 
 ---
 
@@ -1650,7 +1650,7 @@ Assinatura: _____________________
 ---
 
 **Avaliador 2:**
-Nome: LUIZ CARLOS CAMARGO
+Nome: EDICARSIA BARBIERO PILLON
 
 Assinatura: _____________________
 
