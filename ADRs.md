@@ -1,0 +1,12 @@
+# ADRs
+
+Índice gerado pelo pipeline a partir de `docs/adr/`. Não editar à mão — a decisão é escrita no arquivo de origem e esta página é refeita a cada sync.
+
+| ADR | Decisão | Data | Status |
+|---|---|---|---|
+| [ADR-0002](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0002-hospedagem.md) | Hospedagem: AWS gerenciada no lugar da Railway | 26/08/2026 | aceita |
+| [ADR-0004](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0004-jwt-stateless.md) | JWT stateless em vez de sessão em banco | 27/08/2026 | aceita |
+| [ADR-0005](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0005-servico-de-email.md) | Brevo para o e-mail transacional | 31/08/2026 | aceita |
+| [ADR-0011b](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0011b-transporte-do-jwt.md) | JWT em cookie `httpOnly` atrás do proxy do Next | 27/08/2026 | aceita |
+| [ADR-0015](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0015-bibliotecas-de-auth.md) | `bcrypt` direto e PyJWT, sem camadas intermediárias | 27/08/2026 | aceita |
+| [ADR-0017](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0017-subrede-publica.md) | Task Fargate em sub-rede pública, sem NAT Gateway | 26/08/2026 | aceita |

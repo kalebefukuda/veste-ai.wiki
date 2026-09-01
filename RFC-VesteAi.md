@@ -658,11 +658,11 @@ tela central e divergem conforme o perfil e a intenção do usuário.
 
 **Jornada do Consumer:**
 
-![Fluxo do Consumidor](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/jornada-consumidor.png)
+![Fluxo do Consumidor](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/jornada-consumidor.png)
 
 **Jornada do Creator:**
 
-![Fluxo do Criador](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/jornada-criador.png)
+![Fluxo do Criador](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/jornada-criador.png)
 
 Os diagramas completos, incluindo desvios e fluxos alternativos, estão
 na [Seção 3](#3-fluxos-e-comportamento-do-sistema).
@@ -687,7 +687,7 @@ automaticamente à ação interrompida.
 
 **Requisitos cobertos:** RF01, RF02, RF03, RF04
 
-![Login e Cadastro](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-user/login.png)
+![Login e Cadastro](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-user/login.png)
 
 ---
 
@@ -707,7 +707,7 @@ completo. O visitante não precisa estar autenticado para navegar no feed
 
 **Requisitos cobertos:** RF05, RF06
 
-![Feed de Looks](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-user/feed-look.png)
+![Feed de Looks](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-user/feed-look.png)
 
 ---
 
@@ -727,7 +727,7 @@ externas (RN06, seção 2.6).
 
 **Requisitos cobertos:** RF06, RF07, RF08
 
-![Detalhes do Look](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-user/detalhes-look.png)
+![Detalhes do Look](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-user/detalhes-look.png)
 
 ---
 
@@ -749,7 +749,7 @@ os sites das lojas.
 
 **Requisitos cobertos:** RF07, RF08, RF09
 
-![Carrinho](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-user/carrinho.png)
+![Carrinho](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-user/carrinho.png)
 
 ---
 
@@ -769,7 +769,7 @@ com link e uma imagem (RN04, RN08).
 
 **Requisitos cobertos:** RF10, RF11, RF12, RF13, RF14, RF15, RF17
 
-![Editor de Looks](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-user/editor-look.png)
+![Editor de Looks](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-user/editor-look.png)
 
 ---
 
@@ -790,7 +790,7 @@ programas de afiliados de cada loja, e é de responsabilidade do creator
 
 **Requisitos cobertos:** RF16
 
-![Painel do Creator](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/fluxo-user/creator-panel.png)
+![Painel do Creator](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/fluxo-user/creator-panel.png)
 
 ---
 
@@ -886,7 +886,7 @@ e demais) não integram com o VesteAí via API — o sistema apenas redireciona 
 usuário para a URL cadastrada pelo creator, e a transação ocorre inteiramente
 fora da plataforma.
 
-![Diagrama C4 — Nível 1: Contexto](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/c4-model/level-1-context.png)
+![Diagrama C4 — Nível 1: Contexto](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/c4-model/level-1-context.png)
 
 ---
 
@@ -915,7 +915,7 @@ backend — o frontend nunca se comunica diretamente com esses serviços. Esse
 isolamento centraliza o controle de chaves de API e evita que credenciais
 sensíveis sejam expostas no cliente.
 
-![Diagrama C4 — Nível 2: Containers](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/c4-model/level-2-containers.png)
+![Diagrama C4 — Nível 2: Containers](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/c4-model/level-2-containers.png)
 
 ---
 
@@ -962,7 +962,7 @@ se a URL está acessível (resposta HTTP válida) e se o domínio de destino nã
 consta em listas de domínios sinalizados como maliciosos. Não garante a validade
 comercial do link — apenas a acessibilidade e a segurança técnica (RF15, RN06).
 
-![Diagrama C4 — Nível 3: Componentes da API](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/c4-model/level-3-components.png)
+![Diagrama C4 — Nível 3: Componentes da API](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/c4-model/level-3-components.png)
 
 ---
 
@@ -972,7 +972,7 @@ O modelo relacional do VesteAí é composto por cinco entidades principais. O
 diagrama a seguir representa as relações entre elas, seguido pelo esquema
 relacional com os tipos de dados adotados no PostgreSQL.
 
-![DER — Diagrama Entidade-Relacionamento do VesteAí](https://raw.githubusercontent.com/kalebefukuda/veste-ai/04588f2/docs/assets/c4-model/der.png)
+![DER — Diagrama Entidade-Relacionamento do VesteAí](https://raw.githubusercontent.com/kalebefukuda/veste-ai/dev/docs/assets/c4-model/der.png)
 
 ---
 
