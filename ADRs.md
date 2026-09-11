@@ -11,3 +11,4 @@
 | [ADR-0015](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0015-bibliotecas-de-auth.md) | `bcrypt` direto e PyJWT, sem camadas intermediárias | 27/08/2026 | aceita |
 | [ADR-0017](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0017-subrede-publica.md) | Task Fargate em sub-rede pública, sem NAT Gateway | 26/08/2026 | aceita |
 | [ADR-0018](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0018-rate-limit-em-memoria.md) | Rate limit com contador em memória, sem Redis | 05/09/2026 | aceita |
+| [ADR-0019](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0019-imagem-como-precondicao-de-publicacao.md) | Imagem do look é pré-condição de publicação, não coluna obrigatória | 10/09/2026 | aceita |
