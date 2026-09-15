@@ -12,3 +12,5 @@
 | [ADR-0017](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0017-subrede-publica.md) | Task Fargate em sub-rede pública, sem NAT Gateway | 26/08/2026 | aceita |
 | [ADR-0018](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0018-rate-limit-em-memoria.md) | Rate limit com contador em memória, sem Redis | 05/09/2026 | aceita |
 | [ADR-0019](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0019-imagem-como-precondicao-de-publicacao.md) | Imagem do look é pré-condição de publicação, não coluna obrigatória | 10/09/2026 | aceita |
+| [ADR-0020](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0020-feed-publico-como-casa-da-plataforma.md) | Feed público é a casa da plataforma | 11/09/2026 | aceita |
+| [ADR-0021](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0021-ocasiao-como-eixo-unico-de-categoria.md) | Ocasião é o eixo único de categoria do look | 11/09/2026 | aceita |
