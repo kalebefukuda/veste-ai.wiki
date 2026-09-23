@@ -16,3 +16,4 @@
 | [ADR-0021](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0021-ocasiao-como-eixo-unico-de-categoria.md) | Ocasião é o eixo único de categoria do look | 11/09/2026 | aceita |
 | [ADR-0022](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0022-clique-conta-sem-guardar-quem-clicou.md) | O clique conta sem guardar quem clicou | 17/09/2026 | aceita |
 | [ADR-0023](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0023-favorito-fora-do-feed-publico.md) | O favorito vive fora do feed público | 17/09/2026 | aceita |
+| [ADR-0024](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0024-perfil-publico-com-arroba.md) | O perfil público mora em `/@handle` | 22/09/2026 | aceita |
