@@ -17,3 +17,4 @@
 | [ADR-0022](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0022-clique-conta-sem-guardar-quem-clicou.md) | O clique conta sem guardar quem clicou | 17/09/2026 | aceita |
 | [ADR-0023](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0023-favorito-fora-do-feed-publico.md) | O favorito vive fora do feed público | 17/09/2026 | aceita |
 | [ADR-0024](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0024-perfil-publico-com-arroba.md) | O perfil público mora em `/@handle` | 22/09/2026 | aceita |
+| [ADR-0025](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0025-foto-do-look-em-bucket-privado.md) | A foto do look vai para bucket privado, com endereço assinado | 24/09/2026 | aceita |
