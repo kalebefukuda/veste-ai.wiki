@@ -19,3 +19,5 @@
 | [ADR-0024](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0024-perfil-publico-com-arroba.md) | O perfil público mora em `/@handle` | 22/09/2026 | aceita |
 | [ADR-0025](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0025-foto-do-look-em-bucket-privado.md) | A foto do look vai para bucket privado, com endereço assinado | 24/09/2026 | aceita |
 | [ADR-0026](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0026-estado-do-terraform-em-bucket-s3.md) | O estado do Terraform mora num bucket S3 com trava | 27/10/2026 | aceita |
+| [ADR-0027](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0027-foto-da-peca-por-upload.md) | A foto da peça é enviada, e gerar com IA exige foto em todas | 06/11/2026 | aceita |
+| [ADR-0028](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0028-geracao-pelo-vertex-ai.md) | A geração de imagem passa pelo Vertex AI | 06/11/2026 | aceita |
