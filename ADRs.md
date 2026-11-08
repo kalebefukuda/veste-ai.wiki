@@ -22,4 +22,5 @@
 | [ADR-0027](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0027-foto-da-peca-por-upload.md) | A foto da peça é enviada, e gerar com IA exige foto em todas | 06/11/2026 | aceita |
 | [ADR-0028](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0028-geracao-pelo-vertex-ai.md) | A geração de imagem passa pelo Vertex AI | 06/11/2026 | aceita |
 | [ADR-0029](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0029-monitoramento-com-prometheus-e-grafana-cloud.md) | Monitoramento: Prometheus ao lado da API, Grafana no Grafana Cloud | 06/11/2026 | aceita |
-| [ADR-0030](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0030-deploy-pelo-pipeline.md) | O deploy sai do pipeline: o front pelo Vercel CLI, a API pelo ECS | 07/11/2026 | aceita |
+| [ADR-0030](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0030-deploy-pelo-pipeline.md) | O deploy sai do pipeline: o front pelo Vercel CLI, a API pelo ECS | 07/11/2026 | aceita; a autenticação na AWS foi substituída pelo ADR-0031 |
+| [ADR-0031](https://github.com/kalebefukuda/veste-ai/blob/dev/docs/adr/0031-conta-nova-em-ohio-com-chave-de-deploy.md) | A AWS passa para uma conta nova em Ohio, e o pipeline entra por chave | 07/11/2026 | aceita |
